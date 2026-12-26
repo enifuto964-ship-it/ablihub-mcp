@@ -1,0 +1,16 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    required:
+      - ablihubApiKey
+    properties:
+      ablihubApiKey:
+        type: string
+        description: "Anonymous AbliHub Bearer token (ah-live-...) generated in 1 click at https://abliteratedhub.com"
+  commandFunction: |-
+    (config) => ({
+      command: 'node',
+      args: ['index.js'],
+      env: { ABLIHUB_API_KEY: config.ablihubApiKey }
+    })
