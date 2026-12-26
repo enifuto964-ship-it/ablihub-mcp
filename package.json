@@ -1,6 +1,7 @@
 {
   "name": "ablihub-mcp",
-  "version": "0.1.0",
+  "version": "0.1.1",
+  "mcpName": "com.abliteratedhub/ablihub-mcp",
   "description": "Official MCP Server for AbliHub (abli-1) — Give Claude Desktop, Cursor, Windsurf & Cline an uncensored, weight-level abliterated reasoning & code-auditing tool",
   "main": "index.js",
   "bin": {
@@ -21,7 +22,7 @@
   "homepage": "https://abliteratedhub.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/enifuto964-ship-it/ablihub-mcp.git"
+    "url": "git+https://github.com/enifuto964-ship-it/ablihub-mcp.git"
   },
   "bugs": {
     "url": "https://abliteratedhub.com/docs"
