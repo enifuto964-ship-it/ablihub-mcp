@@ -1,0 +1,31 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.abliteratedhub/ablihub-mcp",
+  "title": "AbliHub Uncensored AI (abli-1)",
+  "description": "Weight-level abliterated reasoning LLM tools for security auditing, reverse engineering & code.",
+  "websiteUrl": "https://abliteratedhub.com",
+  "repository": {
+    "url": "https://github.com/enifuto964-ship-it/ablihub-mcp",
+    "source": "github"
+  },
+  "version": "0.1.1",
+  "packages": [
+    {
+      "registryType": "npm",
+      "identifier": "ablihub-mcp",
+      "version": "0.1.1",
+      "transport": {
+        "type": "stdio"
+      },
+      "environmentVariables": [
+        {
+          "name": "ABLIHUB_API_KEY",
+          "description": "Anonymous AbliHub token (ah-live-...) from https://abliteratedhub.com (no email required)",
+          "isRequired": true,
+          "format": "string",
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
